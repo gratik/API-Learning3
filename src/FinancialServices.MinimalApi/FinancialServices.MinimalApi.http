@@ -1,0 +1,6 @@
+@FinancialServices.MinimalApi_HostAddress = http://localhost:5007
+
+GET {{FinancialServices.MinimalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

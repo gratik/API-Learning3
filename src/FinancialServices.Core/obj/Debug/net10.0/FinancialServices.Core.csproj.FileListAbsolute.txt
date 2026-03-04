@@ -1,0 +1,11 @@
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\bin\Debug\net10.0\FinancialServices.Core.deps.json
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\bin\Debug\net10.0\FinancialServices.Core.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\bin\Debug\net10.0\FinancialServices.Core.pdb
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\FinancialServices.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\FinancialServices.Core.AssemblyInfoInputs.cache
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\FinancialServices.Core.AssemblyInfo.cs
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\FinancialServices.Core.csproj.CoreCompileInputs.cache
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\FinancialServices.Core.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\refint\FinancialServices.Core.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\FinancialServices.Core.pdb
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Core\obj\Debug\net10.0\ref\FinancialServices.Core.dll

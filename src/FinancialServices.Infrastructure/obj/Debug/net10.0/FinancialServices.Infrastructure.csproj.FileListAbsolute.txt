@@ -1,0 +1,15 @@
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\bin\Debug\net10.0\FinancialServices.Infrastructure.deps.json
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\bin\Debug\net10.0\FinancialServices.Infrastructure.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\bin\Debug\net10.0\FinancialServices.Infrastructure.pdb
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\bin\Debug\net10.0\FinancialServices.Core.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\bin\Debug\net10.0\FinancialServices.Core.pdb
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.AssemblyInfo.cs
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\Financia.C4924923.Up2Date
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\refint\FinancialServices.Infrastructure.dll
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\FinancialServices.Infrastructure.pdb
+C:\Users\barry\OneDrive\LearningProjects\API Learning\src\FinancialServices.Infrastructure\obj\Debug\net10.0\ref\FinancialServices.Infrastructure.dll

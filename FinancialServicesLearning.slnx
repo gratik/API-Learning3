@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FinancialServices.ControllerApi/FinancialServices.ControllerApi.csproj" />
+    <Project Path="src/FinancialServices.Core/FinancialServices.Core.csproj" />
+    <Project Path="src/FinancialServices.Infrastructure/FinancialServices.Infrastructure.csproj" />
+    <Project Path="src/FinancialServices.MinimalApi/FinancialServices.MinimalApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FinancialServices.ControllerApi.Tests/FinancialServices.ControllerApi.Tests.csproj" />
+    <Project Path="tests/FinancialServices.MinimalApi.Tests/FinancialServices.MinimalApi.Tests.csproj" />
+  </Folder>
+</Solution>
